@@ -1,0 +1,522 @@
+/* Overall Styling */
+
+
+
+body { 
+
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+
+    background-color: rgb(255, 255, 255);
+
+    color:black;
+
+}
+
+h1, h2, h3, h4, dt{
+    color: goldenrod;
+
+}
+
+/* Header Styling */
+
+header { 
+
+    background-color: white;
+
+    color: rgb(94, 14, 14);
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+
+
+/* Navigation Styling */
+
+nav { 
+
+    background-color: white;
+
+    border-bottom: 2px solid goldenrod;
+
+}
+
+
+
+hr {
+
+    color: goldenrod;
+
+    background-color: goldenrod;
+
+}
+
+
+
+nav ul {
+
+    display: flex;
+
+    justify-content: center;
+
+    list-style-type: none;
+
+    padding: 15px;
+
+}
+
+
+
+nav li { margin: 0 15px;
+
+}
+
+
+
+nav a {
+
+    color: green;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    margin: 0 10px;
+    
+    padding: 5px 10px;
+
+    border-radius: 30px;
+
+}
+
+
+
+nav a:hover {
+
+    color: black;
+    background-color: green
+
+}
+
+
+.logo-link:hover {
+  background-color: white;
+
+}
+
+.cta-button {
+
+    border: 12px;
+    font-size: large;
+}
+
+.cta-button:hover {
+
+    background-color: white;
+    color: goldenrod;
+
+}
+
+
+
+/* Banner section */
+
+
+
+.banner{
+
+    position: relative;
+
+    width: 100%;
+
+    height: 450px;
+
+    overflow: hidden;
+
+}
+
+
+
+.banner-image{
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+
+.banner::before{
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(14, 13, 13, 0.45);
+
+}
+
+
+
+.banner-text{
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%,-50%);
+
+    color: white;
+
+    text-align: center;
+
+    width: 80%;
+
+    max-width: 900px;
+
+}
+
+
+
+.banner-text h1{
+
+    font-size: 35px;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.banner-text p{
+
+    font-size: 20px;
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+.banner-btn{
+
+    display: inline-block;
+
+    background: goldenrod;
+
+    color: black;
+
+    text-decoration: none;
+
+    padding: 15px 35px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    transition: .3s;
+
+}
+
+
+
+.banner-btn:hover{
+
+    background: green;
+
+    color: white;
+
+}
+
+
+.recentimage {
+
+    width: 100%;
+
+    height: auto;
+
+
+}
+
+
+
+
+/*Form Styling*/
+form {
+    width: 80%;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+
+/* Tablets */
+
+
+
+@media(max-width:768px){
+
+
+
+    .banner{
+
+        height:350px;
+
+    }
+
+
+
+    .banner-text h1{
+
+        font-size:2.2rem;
+
+    }
+
+
+
+    .banner-text p{
+
+        font-size:1rem;
+
+    }
+
+    nav ul {
+
+        flex-direction: column;
+
+    }
+
+
+
+}
+
+
+
+/* Phones */
+
+
+
+@media(max-width:480px){
+
+
+
+    .banner{
+
+        height:300px;
+
+    }
+
+
+
+    .banner-text h1{
+
+        font-size:1.6rem;
+
+    }
+
+
+
+    .banner-text p{
+
+        display:none;
+
+    }
+
+
+
+}
+
+/* Mobile Menu Button */
+
+#menuButton {
+    display:none;
+}
+
+/* Mobile Navigation */
+
+@media screen and (max-width: 768px) {
+
+    #menuButton {
+        display: block;
+        font-size: 25px;
+        cursor: pointer;
+        border: none;
+        background: none;
+    }
+
+
+    .navbar button:not(#menuButton),
+    .navbar .cta-button {
+        display: none;
+    }
+
+
+    .navbar button.active,
+    .navbar .cta-button.active {
+        display: block;
+    }
+
+}
+  
+
+/* hero Section */
+
+.hero {
+
+    min-height: 85vh;
+
+    background-image:url("/images/Hero image.png");
+
+    background-position: center;
+
+    background-size: cover;
+
+    background-repeat: no-repeat;
+
+
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+
+.hero h2 {
+
+    color: navy;
+
+}
+
+
+/* Content Section */
+
+section {
+
+    background-color: green;
+
+    padding: 25px;
+
+    margin: 20px;
+
+    border-radius: 25px;
+
+    border: 1px solid lightgray;
+
+    border-color: goldenrod;
+
+    
+
+}
+
+
+
+/* Card Styling */
+
+.card{
+
+    background-color: white;
+
+    border: 1px solid lightgray;
+
+    border-radius: 8px;
+
+    padding: 20px;
+
+    transition: .3s;
+
+}
+
+
+
+.card:hover {
+
+    box-shadow: 0px 4px 10px lightgray;
+
+}
+
+
+
+/* Button Styling */
+
+button {
+
+    background-color: goldenrod;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+
+button:hover {
+
+    background-color: green;
+
+}
+
+
+
+/* Footer Styling */
+
+footer {
+
+    background-color: goldenrod;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 20px;
+
+}
+
+
